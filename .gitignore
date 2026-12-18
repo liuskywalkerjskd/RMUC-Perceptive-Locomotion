@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+logs/
+out/
+evals/
+runs/
+swanlog/
+MUJOCO_LOG.TXT
+.pytest_cache/
+.venv/
